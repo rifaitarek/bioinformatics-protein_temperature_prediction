@@ -1,0 +1,12 @@
+streamlit
+pandas
+numpy
+biopython
+scikit-learn
+joblib
+torch
+transformers
+sentencepiece
+tqdm
+matplotlib
+xgboost
